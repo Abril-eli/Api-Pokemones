@@ -14,5 +14,3 @@ class AppContainer(context: Context) {
     val trainerRepository = TrainerRepository(api)
     val pokemonRepository = PokemonRepository(api)
 }
-
-}
